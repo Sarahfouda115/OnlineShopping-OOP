@@ -1,0 +1,134 @@
+
+============================================================
+1. CREATE CATEGORIES
+============================================================
+Category 1: Electronics
+Category 2: Education
+Category 3: Accessories
+
+============================================================
+2. CREATE PRODUCTS
+============================================================
+ID: 101 | Laptop | Price: $1200.00 | Stock: 5 | Category: Electronics | Type: Physical | Weight: 2.1kg | Shipping: $25.00
+ID: 102 | Wireless Mouse | Price: $35.00 | Stock: 10 | Category: Accessories | Type: Physical | Weight: 0.2kg | Shipping: $5.00
+ID: 103 | Python OOP Course | Price: $80.00 | Stock: 100 | Category: Education | Type: Digital | Download: https://example.com/python-course
+
+============================================================
+3. CREATE CUSTOMERS
+============================================================
+Customer 1 added: True
+Customer 2 added: True
+Customer ID: 1 | Name: Sarah | Email: sarah@example.com
+Customer ID: 2 | Name: Ahmed | Email: ahmed@example.com
+
+============================================================
+4. SEARCH PRODUCTS
+============================================================
+ID: 101 | Laptop | Price: $1200.00 | Stock: 5 | Category: Electronics | Type: Physical | Weight: 2.1kg | Shipping: $25.00
+Search for 'phone': No products found.
+
+============================================================
+5. SHOPPING CART
+============================================================
+Added 'Laptop' to cart.
+Added 'Wireless Mouse' to cart.
+Added 'Python OOP Course' to cart.
+Cart #C1
+- Laptop x 1 = $1225.00
+- Wireless Mouse x 2 = $75.00
+- Python OOP Course x 1 = $80.00
+Total: $1380.00
+
+============================================================
+6. UPDATE CART
+============================================================
+Update mouse quantity: True
+Cart #C1
+- Laptop x 1 = $1225.00
+- Wireless Mouse x 3 = $110.00
+- Python OOP Course x 1 = $80.00
+Total: $1415.00
+
+============================================================
+7. REMOVE PRODUCT FROM CART
+============================================================
+Remove Python course: True
+Cart #C1
+- Laptop x 1 = $1225.00
+- Wireless Mouse x 3 = $110.00
+Total: $1335.00
+
+============================================================
+8. CREATE ORDER
+============================================================
+Order created successfully.
+Order #1001
+Customer: Sarah
+Status: Confirmed
+- Laptop x 1 = $1200.00
+- Wireless Mouse x 3 = $105.00
+Total: $1305.00
+
+============================================================
+9. ORDER HISTORY
+============================================================
+Order history for Sarah:
+- Order #1001 | Status: Confirmed | Total: $1305.00
+
+============================================================
+10. STOCK AFTER ORDER
+============================================================
+ID: 101 | Laptop | Price: $1200.00 | Stock: 4 | Category: Electronics | Type: Physical | Weight: 2.1kg | Shipping: $25.00
+ID: 102 | Wireless Mouse | Price: $35.00 | Stock: 7 | Category: Accessories | Type: Physical | Weight: 0.2kg | Shipping: $5.00
+
+============================================================
+11. VALIDATION - OUT OF STOCK
+============================================================
+Not enough stock for 'Laptop'. (requested quantity exceeds available stock)
+
+============================================================
+12. VALIDATION - PRODUCT NOT FOUND
+============================================================
+Product not found.
+
+============================================================
+13. VALIDATION - EMPTY CART
+============================================================
+Cannot create an order from an empty cart.
+
+============================================================
+14. UPDATE PRODUCT
+============================================================
+Price update: True
+ID: 102 | Wireless Mouse | Price: $40.00 | Stock: 7 | Category: Accessories | Type: Physical | Weight: 0.2kg | Shipping: $5.00
+
+============================================================
+15. CANCEL ORDER
+============================================================
+Cancel order: True
+Order #1001
+Customer: Sarah
+Status: Cancelled
+- Laptop x 1 = $1200.00
+- Wireless Mouse x 3 = $105.00
+Total: $1305.00
+
+============================================================
+16. STOCK AFTER CANCELLATION
+============================================================
+ID: 101 | Laptop | Price: $1200.00 | Stock: 5 | Category: Electronics | Type: Physical | Weight: 2.1kg | Shipping: $25.00
+ID: 102 | Wireless Mouse | Price: $40.00 | Stock: 10 | Category: Accessories | Type: Physical | Weight: 0.2kg | Shipping: $5.00
+
+============================================================
+17. VALIDATION - CANCEL AGAIN
+============================================================
+Cancel again: False
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 772, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/connection.py", line 37, in get_or_create_client
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/daemon.py", line 124, in start_daemon
+TimeoutError: Timed out waiting for artifact tool daemon socket. Set ARTIFACT_TOOL_RPC_DAEMON_STARTUP_TIMEOUT_S=<seconds> to increase the limit.
